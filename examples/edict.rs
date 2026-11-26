@@ -78,7 +78,7 @@ impl eframe::App for EguiProbeEdictApp {
         let Self { world, selected } = self;
 
         egui::Panel::top("header").show(ui, |ui| {
-            egui::widgets::global_theme_preference_switch(ui);
+            egui::widgets::global_theme_preference_buttons(ui);
         });
 
         egui::Panel::left("entities").show(ui, |ui| {

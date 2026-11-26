@@ -49,7 +49,7 @@ proc_easy::easy_parse! {
 }
 
 proc_easy::easy_parse! {
-    #[allow(unused)]
+    #[allow(unused, clippy::enum_variant_names)]
     #[derive(Clone, Copy)]
     enum RenameCase {
         SnakeCase(snake_case),
