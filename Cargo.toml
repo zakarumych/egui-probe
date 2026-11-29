@@ -24,14 +24,14 @@ egui-probe-proc = { path = "proc", version = "=0.14.0", optional = true }
 egui = { version = "0.37" }
 
 smallvec1 = { package = "smallvec", version = "1", features = [
-    "const_generics",
+  "const_generics",
 ], optional = true }
 smallvec2 = { package = "smallvec", version = "2.0.0-beta.3", optional = true }
 hashbrown = { version = "0.17", optional = true }
 
 [dev-dependencies]
 eframe = "0.37"
-edict = "1.0.0-rc8"
+edict = "1.0.0-rc10"
 
 [[example]]
 name = "demo"

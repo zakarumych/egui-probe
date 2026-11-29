@@ -37,18 +37,15 @@ enum InlinedTags {
     },
 }
 
-#[derive(EguiProbe)]
+#[derive(EguiProbe, Default)]
 #[egui_probe(tags combobox)]
 enum ComboBoxTags {
+    #[default]
     Empty,
 
-    Num { value: usize },
-}
-
-impl Default for ComboBoxTags {
-    fn default() -> Self {
-        ComboBoxTags::Empty
-    }
+    Num {
+        value: usize,
+    },
 }
 
 #[derive(Default, EguiProbe)]
@@ -174,7 +171,7 @@ impl EguiProbeDemoApp {
 impl eframe::App for EguiProbeDemoApp {
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
         egui::Panel::top("header").show(ui, |ui| {
-            egui::widgets::global_theme_preference_switch(ui);
+            egui::widgets::global_theme_preference_buttons(ui);
         });
 
         egui::CentralPanel::default().show(ui, |ui| {
